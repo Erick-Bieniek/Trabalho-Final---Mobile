@@ -5,7 +5,7 @@ não tem login, não usa internet e os dados ficam só no celular.
 
 Trabalho final de Desenvolvimento Mobile (Ciência da Computação, URI Erechim - Turma 2024T2).
 
-Equipe: Erick, Grazieli e Gustavo.
+Equipe: Erick e Grazieli.
 
 ## O que o app faz
 

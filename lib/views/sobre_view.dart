@@ -33,7 +33,7 @@ class SobreView extends StatelessWidget {
         ),
         const CartaoSecao(
           titulo: 'Equipe',
-          child: Text('Erick, Grazieli e Gustavo'),
+          child: Text('Erick e Grazieli'),
         ),
         const CartaoSecao(
           titulo: 'Versão',
