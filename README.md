@@ -9,13 +9,15 @@ Equipe: Erick e Grazieli.
 
 ## Entrega de Desenvolvimento Mobile
 
+Tudo o que o professor pediu está junto na pasta **[Entregas_Mobile](Entregas_Mobile/)**.
+O código-fonte é o resto deste repositório (pasta `lib/`).
+
 | Item | Arquivo |
 |---|---|
-| Código-fonte da versão final | este repositório (pasta `lib/`) |
-| Documento com as funcionalidades e os prints de todas as telas | [docs/Documentacao_NoBolso_Mobile.pdf](docs/Documentacao_NoBolso_Mobile.pdf) |
-| Diagrama Entidade-Relacionamento do banco | [docs/diagrama-er.md](docs/diagrama-er.md) (também na seção 3 do documento) |
-| Prints das telas (tirados do app rodando no emulador) | [docs/prints/](docs/prints/) |
-| Documento gerado pelo app (anexo) | [docs/anexos/relatorio_gerado_pelo_app.pdf](docs/anexos/relatorio_gerado_pelo_app.pdf) |
+| Documento com as funcionalidades e os prints de todas as telas | [Documentacao_NoBolso_Mobile.pdf](Entregas_Mobile/Documentacao_NoBolso_Mobile.pdf) |
+| Diagrama Entidade-Relacionamento do banco | [Diagrama_ER.md](Entregas_Mobile/Diagrama_ER.md) (também na seção 3 do documento) |
+| Prints das telas (tirados do app rodando no emulador) | [prints/](Entregas_Mobile/prints/) |
+| Relatório gerado pelo app (anexo do documento) | [Relatorio_gerado_pelo_app.pdf](Entregas_Mobile/Relatorio_gerado_pelo_app.pdf) |
 | Vídeo narrado demonstrando o app | em produção |
 
 ## O que o app faz
@@ -94,7 +96,7 @@ escutando recarregam os dados.
 
 SQLite com 5 tabelas, criado em `database/database_helper.dart`. O diagrama
 Entidade-Relacionamento completo, com os relacionamentos e as regras, está em
-[docs/diagrama-er.md](docs/diagrama-er.md).
+[Entregas_Mobile/Diagrama_ER.md](Entregas_Mobile/Diagrama_ER.md).
 
 ```mermaid
 erDiagram
