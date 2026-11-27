@@ -41,6 +41,29 @@ class _PerfilDialogState extends State<PerfilDialog> {
     if (mounted) Navigator.pop(context);
   }
 
+  /// Apagar tudo é sem volta, então pergunta antes (igual às outras exclusões).
+  Future<void> _apagarTudo() async {
+    final confirmou = await showDialog<bool>(
+      context: context,
+      builder: (contextoDialogo) => AlertDialog(
+        title: const Text('Apagar todos os lançamentos?'),
+        content: const Text('Isso remove todos os lançamentos do aparelho.'),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(contextoDialogo, false),
+            child: const Text('Cancelar'),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(contextoDialogo, true),
+            style: TextButton.styleFrom(foregroundColor: Cores.despesa),
+            child: const Text('Apagar'),
+          ),
+        ],
+      ),
+    );
+    if (confirmou == true) await _viewModel.apagarTudo();
+  }
+
   @override
   Widget build(BuildContext context) => ListenableBuilder(
     listenable: _viewModel,
@@ -99,7 +122,7 @@ class _PerfilDialogState extends State<PerfilDialog> {
                   style: OutlinedButton.styleFrom(
                     foregroundColor: Cores.despesa,
                   ),
-                  onPressed: _viewModel.ocupado ? null : _viewModel.apagarTudo,
+                  onPressed: _viewModel.ocupado ? null : _apagarTudo,
                   child: const Text('Apagar lançamentos'),
                 ),
               ],

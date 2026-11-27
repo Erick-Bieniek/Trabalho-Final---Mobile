@@ -7,6 +7,17 @@ Trabalho final de Desenvolvimento Mobile (Ciência da Computação, URI Erechim 
 
 Equipe: Erick e Grazieli.
 
+## Entrega de Desenvolvimento Mobile
+
+| Item | Arquivo |
+|---|---|
+| Código-fonte da versão final | este repositório (pasta `lib/`) |
+| Documento com as funcionalidades e os prints de todas as telas | [docs/Documentacao_NoBolso_Mobile.pdf](docs/Documentacao_NoBolso_Mobile.pdf) |
+| Diagrama Entidade-Relacionamento do banco | [docs/diagrama-er.md](docs/diagrama-er.md) (também na seção 3 do documento) |
+| Prints das telas (tirados do app rodando no emulador) | [docs/prints/](docs/prints/) |
+| Documento gerado pelo app (anexo) | [docs/anexos/relatorio_gerado_pelo_app.pdf](docs/anexos/relatorio_gerado_pelo_app.pdf) |
+| Vídeo narrado demonstrando o app | em produção |
+
 ## O que o app faz
 
 - Cadastra receitas e despesas (valor, categoria, data, descrição e se é fixa ou não).
@@ -24,6 +35,7 @@ Equipe: Erick e Grazieli.
 ## Como rodar
 
 Precisa ter o Flutter instalado e um emulador Android aberto (ou um celular ligado no PC).
+O passo a passo completo, inclusive para configurar um PC do zero, está no [COMO_RODAR.md](COMO_RODAR.md).
 
 ```
 flutter pub get
@@ -34,6 +46,12 @@ Para rodar os testes:
 
 ```
 flutter test
+```
+
+Para gerar os prints de todas as telas (ficam em `build/telas/`):
+
+```
+flutter test tool/capturar_telas_test.dart
 ```
 
 No Windows, é preciso ligar o Modo de Desenvolvedor (Configurações > Sistema > Para desenvolvedores),
@@ -65,6 +83,7 @@ lib/
   utils/                formatação de dinheiro e datas, validações
   theme/                cores e fontes
 test/                   testes automatizados
+tool/                   script que gera os prints das telas
 ```
 
 Quando um lançamento é salvo em uma tela, as outras precisam se atualizar. Para isso existe
@@ -73,7 +92,20 @@ escutando recarregam os dados.
 
 ## Banco de dados
 
-SQLite com 5 tabelas, criado em `database/database_helper.dart`:
+SQLite com 5 tabelas, criado em `database/database_helper.dart`. O diagrama
+Entidade-Relacionamento completo, com os relacionamentos e as regras, está em
+[docs/diagrama-er.md](docs/diagrama-er.md).
+
+```mermaid
+erDiagram
+    CATEGORIAS ||--o{ LANCAMENTOS : "classifica"
+    CATEGORIAS |o--o| ORCAMENTOS : "tem limite (opcional)"
+    ORCAMENTOS ||--o{ ALERTAS_ENVIADOS : "gera"
+    CONFIGURACOES {
+        TEXT chave PK
+        TEXT valor
+    }
+```
 
 | Tabela | Para que serve |
 |---|---|

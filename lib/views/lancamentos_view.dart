@@ -190,35 +190,40 @@ class _LancamentosViewState extends State<LancamentosView> {
                       onSelected: (_) => _viewModel.mudarTipo(opcao),
                     ),
                   ),
-                DropdownButton<int?>(
-                  value: _viewModel.categoriaId,
-                  underline: const SizedBox(),
-                  borderRadius: BorderRadius.circular(16),
-                  hint: const Text('Categoria'),
-                  items: [
-                    const DropdownMenuItem(
-                      value: null,
-                      child: Text('Todas as categorias'),
-                    ),
-                    for (final categoria in _viewModel.categoriasDoTipo)
-                      DropdownMenuItem(
-                        value: categoria.id,
-                        child: Row(
-                          children: [
-                            Bolinha(categoria.color),
-                            const SizedBox(width: 8),
-                            Text(
-                              _viewModel.tipo == null
-                                  ? '${categoria.nome} (${categoria.tipo.rotulo.toLowerCase()})'
-                                  : categoria.nome,
-                            ),
-                          ],
-                        ),
-                      ),
-                  ],
-                  onChanged: _viewModel.mudarCategoria,
-                ),
               ],
+            ),
+          ),
+          // Linha própria: na fileira de cima o texto ficava cortado na borda.
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 16),
+            child: DropdownButton<int?>(
+              isExpanded: true,
+              value: _viewModel.categoriaId,
+              underline: const SizedBox(),
+              borderRadius: BorderRadius.circular(16),
+              hint: const Text('Categoria'),
+              items: [
+                const DropdownMenuItem(
+                  value: null,
+                  child: Text('Todas as categorias'),
+                ),
+                for (final categoria in _viewModel.categoriasDoTipo)
+                  DropdownMenuItem(
+                    value: categoria.id,
+                    child: Row(
+                      children: [
+                        Bolinha(categoria.color),
+                        const SizedBox(width: 8),
+                        Text(
+                          _viewModel.tipo == null
+                              ? '${categoria.nome} (${categoria.tipo.rotulo.toLowerCase()})'
+                              : categoria.nome,
+                        ),
+                      ],
+                    ),
+                  ),
+              ],
+              onChanged: _viewModel.mudarCategoria,
             ),
           ),
           CheckboxListTile(

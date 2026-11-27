@@ -107,7 +107,9 @@ class _LancamentoFormViewState extends State<LancamentoFormView> {
       context: context,
       builder: (contextoDialogo) => AlertDialog(
         title: const Text('Excluir lançamento?'),
-        content: const Text('Essa ação não pode ser desfeita.'),
+        content: const Text(
+          'O lançamento será removido. Logo depois, dá para desfazer pelo aviso.',
+        ),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(contextoDialogo, false),

@@ -1,0 +1,38 @@
+{
+    // Atalhos: Ctrl+Shift+P > "Tasks: Run Task" > escolha uma da lista.
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Abrir emulador (Pixel 8)",
+            "type": "shell",
+            "command": "flutter emulators --launch Pixel_8",
+            "problemMatcher": []
+        },
+        {
+            "label": "Rodar testes",
+            "type": "shell",
+            "command": "flutter test",
+            "group": "test",
+            "problemMatcher": []
+        },
+        {
+            "label": "Gerar prints das telas (build/telas)",
+            "type": "shell",
+            "command": "flutter test tool/capturar_telas_test.dart",
+            "problemMatcher": []
+        },
+        {
+            "label": "Procurar erros no código (analyze)",
+            "type": "shell",
+            "command": "flutter analyze",
+            "problemMatcher": []
+        },
+        {
+            "label": "Gerar APK para instalar no celular",
+            "type": "shell",
+            "command": "flutter build apk --release",
+            "group": "build",
+            "problemMatcher": []
+        }
+    ]
+}
