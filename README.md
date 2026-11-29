@@ -3,11 +3,11 @@
 App de finanças pessoais feito em Flutter (Dart) com banco SQLite. Funciona 100% offline:
 não tem login, não usa internet e os dados ficam só no celular.
 
-Trabalho final de Desenvolvimento Mobile (Ciência da Computação, URI Erechim - Turma 2024T2).
+Trabalho final de Programação para Dispositivos Móveis (Ciência da Computação, URI Erechim - Turma 2024T2).
 
 Equipe: Erick e Grazieli.
 
-## Entrega de Desenvolvimento Mobile
+## Entrega de Programação para Dispositivos Móveis
 
 Tudo o que o professor pediu está junto na pasta **[Entregas_Mobile](Entregas_Mobile/)**.
 O código-fonte é o resto deste repositório (pasta `lib/`).
@@ -126,7 +126,7 @@ Algumas escolhas:
 - O banco está na versão 2. Quem tinha a versão 1 ganha a coluna `fixo` automaticamente,
   sem perder dados.
 
-## Requisitos do trabalho de Desenvolvimento Mobile
+## Requisitos do trabalho de Programação para Dispositivos Móveis
 
 | Pedido no enunciado | Como fizemos em Flutter | Onde aparece |
 |---|---|---|
