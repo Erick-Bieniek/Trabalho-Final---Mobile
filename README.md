@@ -18,7 +18,7 @@ O código-fonte é o resto deste repositório (pasta `lib/`).
 | Diagrama Entidade-Relacionamento do banco | [Diagrama_ER.md](Entregas_Mobile/Diagrama_ER.md) (também na seção 3 do documento) |
 | Prints das telas (tirados do app rodando no emulador) | [prints/](Entregas_Mobile/prints/) |
 | Relatório gerado pelo app (anexo do documento) | [Relatorio_gerado_pelo_app.pdf](Entregas_Mobile/Relatorio_gerado_pelo_app.pdf) |
-| Vídeo narrado demonstrando o app | em produção |
+| Vídeo narrado demonstrando o app (4 min 40 s) | [Video_NoBolso.mp4](Entregas_Mobile/Video_NoBolso.mp4) |
 
 ## O que o app faz
 
